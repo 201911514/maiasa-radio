@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "weekday": "月",
+   "theme": "ai",
+   "title": "11月30日（月） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "OpenAIがアップルを反訴",
+    "DeepSeekの安全試験",
+    "AIの会社が数学の難問に挑む",
+    "世界の1分：スペイン総選挙"
+   ],
+   "status": "公開OK",
+   "duration": 269.78,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 53,
+    "rechecked": 3,
+    "words": 81
+   }
+  },
+  {
    "date": "2026-11-28",
    "weekday": "土",
    "theme": "sum",
@@ -272,5 +294,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-11-28T04:28+09:00"
+ "updated": "2026-11-30T04:30+09:00"
 }
