@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "weekday": "水",
+   "theme": "world",
+   "title": "12月2日（水） 世界ニュース特集",
+   "subtitle": "世界の話題を3つ、じっくり",
+   "topics": [
+    "金正恩氏、初の国賓として中国へ",
+    "エストニア、ロシアとの国境を閉鎖",
+    "ドゥテルテ前大統領の裁判が始まる"
+   ],
+   "status": "公開OK",
+   "duration": 281.29,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 51,
+    "rechecked": 3,
+    "words": 109
+   }
+  },
+  {
    "date": "2026-12-01",
    "weekday": "火",
    "theme": "eco",
@@ -316,5 +337,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-01T04:31+09:00"
+ "updated": "2026-12-02T04:28+09:00"
 }
