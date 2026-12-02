@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "weekday": "木",
+   "theme": "ai",
+   "title": "12月3日（木） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "エヌビディアのCEO、議会で証言",
+    "カナダ政府にAIを使った攻撃か",
+    "AIがレントゲンの見落としを発見",
+    "世界の1分：NATO外相会合"
+   ],
+   "status": "公開OK",
+   "duration": 279.25,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 0,
+    "words": 137
+   }
+  },
+  {
    "date": "2026-12-02",
    "weekday": "水",
    "theme": "world",
@@ -261,7 +283,7 @@
    ],
    "status": "公開OK",
    "duration": 304.74,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 47,
@@ -337,5 +359,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-02T04:28+09:00"
+ "updated": "2026-12-03T04:31+09:00"
 }
