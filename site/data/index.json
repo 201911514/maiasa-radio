@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "weekday": "月",
+   "theme": "ai",
+   "title": "12月7日（月） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "AIが暗号の弱点を発見",
+    "AIだけで作った曲に厳しく",
+    "EU、2社に正式調査か",
+    "世界の1分：パキスタンで人質事件"
+   ],
+   "status": "公開OK",
+   "duration": 279.53,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 54,
+    "rechecked": 2,
+    "words": 189
+   }
+  },
+  {
    "date": "2026-12-05",
    "weekday": "土",
    "theme": "sum",
@@ -396,5 +418,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-05T04:32+09:00"
+ "updated": "2026-12-07T04:29+09:00"
 }
