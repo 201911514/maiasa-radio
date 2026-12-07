@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "weekday": "火",
+   "theme": "eco",
+   "title": "12月8日（火） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "日経平均、6万円割れ続く",
+    "米国の金利、今週決定",
+    "米国株、1日23時間取引に",
+    "世界の1分：イスラエル新政権へ"
+   ],
+   "status": "公開OK",
+   "duration": 297.26,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 2,
+    "words": 217
+   }
+  },
+  {
    "date": "2026-12-07",
    "weekday": "月",
    "theme": "ai",
@@ -268,7 +290,7 @@
    ],
    "status": "公開OK",
    "duration": 274.35,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 54,
@@ -418,5 +440,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-07T04:29+09:00"
+ "updated": "2026-12-08T04:31+09:00"
 }
