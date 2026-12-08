@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "weekday": "水",
+   "theme": "world",
+   "title": "12月9日（水） 世界ニュース特集",
+   "subtitle": "世界の話題を3つ、じっくり",
+   "topics": [
+    "イスラエル、新政権の信任投票へ",
+    "ドイツ、右派政党が初めて州のトップに",
+    "米国、政府閉鎖の期限迫る"
+   ],
+   "status": "公開OK",
+   "duration": 275.54,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 53,
+    "rechecked": 0,
+    "words": 191
+   }
+  },
+  {
    "date": "2026-12-08",
    "weekday": "火",
    "theme": "eco",
@@ -268,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 271.5,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 54,
@@ -440,5 +461,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-08T04:31+09:00"
+ "updated": "2026-12-09T04:28+09:00"
 }
