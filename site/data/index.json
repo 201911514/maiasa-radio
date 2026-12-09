@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "weekday": "木",
+   "theme": "ai",
+   "title": "12月10日（木） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "グーグル、ライバルのAIも利用",
+    "AIの設定を持ち運べる共通ルールへ",
+    "ビットコイン、AIの暗号発見で急落",
+    "世界の1分：イスラエル信任投票"
+   ],
+   "status": "公開OK",
+   "duration": 270.07,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 3,
+    "words": 170
+   }
+  },
+  {
    "date": "2026-12-09",
    "weekday": "水",
    "theme": "world",
@@ -267,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 269.58,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 54,
@@ -461,5 +483,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-09T04:28+09:00"
+ "updated": "2026-12-10T04:30+09:00"
 }
