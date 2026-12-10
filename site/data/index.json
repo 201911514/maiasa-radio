@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "weekday": "金",
+   "theme": "eco",
+   "title": "12月11日（金） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "米国、ことし2回目の利上げ",
+    "日経平均、反発も6万円届かず",
+    "米国、政府閉鎖の回避へ攻防",
+    "世界の1分：イスラエル新政権"
+   ],
+   "status": "公開OK",
+   "duration": 282.32,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 54,
+    "rechecked": 0,
+    "words": 227
+   }
+  },
+  {
    "date": "2026-12-10",
    "weekday": "木",
    "theme": "ai",
@@ -268,7 +290,7 @@
    ],
    "status": "公開OK",
    "duration": 271.27,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 55,
@@ -483,5 +505,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-10T04:30+09:00"
+ "updated": "2026-12-11T04:30+09:00"
 }
