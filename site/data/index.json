@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "weekday": "土",
+   "theme": "sum",
+   "title": "12月12日（土） 今週のまとめ",
+   "subtitle": "今週の話題を、もう一歩深く",
+   "topics": [
+    "イスラエル、新政権が発足へ",
+    "米国、金利と予算の綱引き",
+    "AIの暗号発見、広がる影響"
+   ],
+   "status": "公開OK",
+   "duration": 280.5,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 55,
+    "rechecked": 0,
+    "words": 219
+   }
+  },
+  {
    "date": "2026-12-11",
    "weekday": "金",
    "theme": "eco",
@@ -268,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 282.73,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 55,
@@ -505,5 +526,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-11T04:30+09:00"
+ "updated": "2026-12-12T04:31+09:00"
 }
