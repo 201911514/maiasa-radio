@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "weekday": "月",
+   "theme": "ai",
+   "title": "12月14日（月） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "エヌビディア半導体の中国流出で起訴",
+    "グーグル、絵を「層」に分けるAI",
+    "先回りするAI「クロード・デュエット」",
+    "世界の1分：ホルムズ海峡で機雷"
+   ],
+   "status": "公開OK",
+   "duration": 277.27,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 60,
+    "rechecked": 2,
+    "words": 208
+   }
+  },
+  {
    "date": "2026-12-12",
    "weekday": "土",
    "theme": "sum",
@@ -267,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 273.83,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 52,
@@ -526,5 +548,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-12T04:31+09:00"
+ "updated": "2026-12-14T04:30+09:00"
 }
