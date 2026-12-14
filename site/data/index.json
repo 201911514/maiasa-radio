@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "weekday": "火",
+   "theme": "eco",
+   "title": "12月15日（火） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "日銀短観、7回続けて改善",
+    "日経平均、1000円超の反発",
+    "原油、4か月ぶり安値から反発",
+    "世界の1分：セルビアで工場爆発"
+   ],
+   "status": "公開OK",
+   "duration": 281.19,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 54,
+    "rechecked": 1,
+    "words": 223
+   }
+  },
+  {
    "date": "2026-12-14",
    "weekday": "月",
    "theme": "ai",
@@ -268,7 +290,7 @@
    ],
    "status": "公開OK",
    "duration": 269.78,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 53,
@@ -548,5 +570,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-14T04:30+09:00"
+ "updated": "2026-12-15T04:28+09:00"
 }
