@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "weekday": "木",
+   "theme": "ai",
+   "title": "12月17日（木） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "米国の4州、AI大手を提訴",
+    "米中会談、半導体の輸出拡大か",
+    "グーグル、守りのサイバーAI",
+    "世界の1分：捕虜の交換"
+   ],
+   "status": "公開OK",
+   "duration": 285.24,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 2,
+    "words": 206
+   }
+  },
+  {
    "date": "2026-12-16",
    "weekday": "水",
    "theme": "world",
@@ -261,7 +283,7 @@
    ],
    "status": "公開OK",
    "duration": 281.29,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 51,
@@ -585,5 +607,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-16T04:30+09:00"
+ "updated": "2026-12-17T04:30+09:00"
 }
