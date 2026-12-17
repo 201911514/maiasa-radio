@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-18",
+   "weekday": "金",
+   "theme": "eco",
+   "title": "12月18日（金） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "日銀、今日にも利上げの見通し",
+    "日経平均、大幅反発",
+    "欧州中銀は利上げ、英は据え置き",
+    "世界の1分：インドとEUが貿易協定"
+   ],
+   "status": "公開OK",
+   "duration": 288.08,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 55,
+    "rechecked": 2,
+    "words": 202
+   }
+  },
+  {
    "date": "2026-12-17",
    "weekday": "木",
    "theme": "ai",
@@ -262,7 +284,7 @@
    ],
    "status": "公開OK",
    "duration": 279.25,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 56,
@@ -607,5 +629,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-17T04:30+09:00"
+ "updated": "2026-12-18T04:32+09:00"
 }
