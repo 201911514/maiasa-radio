@@ -100,6 +100,45 @@ class Check(unittest.TestCase):
         self.assertIn("ジュウナナチョウ円", r["tts_text"])
         self.assertIn("5400人", r["tts_text"])
 
+    # 2026-12-05・08・14・16 の本番で、聞き取りは正しいのに数字の確認で不合格になった実際の行
+    def _cy(self, script, heard, yomi):
+        tts = prepare_line(script, RD, yomi)["tts_text"]
+        return check_line(script, tts, heard, RD, CFG["min_ratio"], yomi)
+
+    def test_number_inside_yomi_word_passes(self):
+        cases = [
+            ("北朝鮮のトップとしては、44年ぶりだと伝えられています。", {"北朝鮮": "きたちょうせん", "44年": "よんじゅうよねん", "伝えられて": "つたえられて"},
+             "北朝鮮のトップとしては44年ぶりだと伝えられています。"),
+            ("取引の終わりの時間を30分延ばしました。", {"取引": "とりひき", "30分": "さんじゅっぷん", "延ばし": "のばし"},
+             "取引の終わりの時間を30分 のばしました。"),
+            ("おはようございます。12月14日、月曜日の「毎朝5分ラジオ」です。", {"12月14日": "じゅうにがつじゅうよっか", "5分": "ごふん"},
+             "おはようございます。12月14日月曜日の 毎朝 5分 ラジオです。"),
+        ]
+        for script, yomi, heard in cases:
+            r = self._cy(script, heard, yomi)
+            self.assertTrue(r["ok"], (script, r["issues"]))
+
+    def test_wrong_number_inside_yomi_word_fails(self):
+        r = self._cy("北朝鮮のトップとしては、44年ぶりです。", "北朝鮮のトップとしては45年ぶりです。",
+                     {"北朝鮮": "きたちょうせん", "44年": "よんじゅうよねん"})
+        self.assertIn("数字", [i["type"] for i in r["issues"]])
+
+    def test_dropped_unit_inside_yomi_word_still_fails(self):
+        # 2026-12-04 の実際の聞き取り：読みを指定した「160円」の「円」が落ちた
+        r = self._cy("160円より円安になるのは、夏以来のことです。", "160より円安になるのは夏以来のことです。",
+                     {"160円": "ひゃくろくじゅうえん", "夏": "なつ", "以来": "いらい"})
+        self.assertIn("数字と単位", [i["type"] for i in r["issues"]])
+
+    def test_dictionary_term_with_digits_passes(self):
+        for script, heard in [("主要な国と地域が集まる、G20の首脳会議が開かれました。", "主要な国と地域が集まる g20の首脳会議が開かれました。"),
+                              ("G20には、どんな国が参加しているんですか？", "G20 にはどんな国が参加しているんですか？")]:
+            r = self._c(script, heard)
+            self.assertTrue(r["ok"], (script, r["issues"]))
+
+    def test_dictionary_term_misheard_fails(self):
+        r = self._c("G20の首脳会議が開かれました。", "G7の首脳会議が開かれました。")
+        self.assertFalse(r["ok"])
+
     def test_skipped_phrase_fails(self):
         r = self._c("民主党が下院で過半数を取り、上院でも多数派になる見通しです。", "民主党が下院で過半数を取る見通しです。")
         self.assertIn("全体", [i["type"] for i in r["issues"]])

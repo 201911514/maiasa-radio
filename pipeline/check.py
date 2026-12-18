@@ -11,6 +11,14 @@
 ・音声には事前チェックでカタカナの読み（センヒャクゴジュウハチオクドル）を渡して、確実に読ませる
 ・聞き取り結果に億・兆がなくても、数字の部分と単位（1158・ドル）が合っていれば合格とする
 数字そのものの読み間違い（1158→1185）や単位の取り違え（ドル→円）は、これまでどおり不合格になる。
+
+行ごとに読みを指定した言葉・読み辞書の言葉に含まれる数字（2026-12-18 に修正）：
+「44年（よんじゅうよねん）」「30分」「12月14日」「G20」などは、数字だけの読み（ヨンジュウヨン、ニジュウ）では
+聞き取り結果と照合できず、正しく聞き取れていても不合格になっていた（12-05・08・14・16・17 の本番で確認）。
+そのため、これらの数字は数字の確認から外し、代わりに
+・読みを指定した言葉：聞き取り結果に同じ数字（5,400 と 5400 は同じとみなす）か、指定した読みがあること
+・読み辞書の言葉：用語の確認（聞き取り結果が同じ書き方か、同じ読み）
+で確かめる。数字と単位の組み合わせ（円の聞き落としなど）は、これまでどおり台本全体で確かめる。
 """
 from __future__ import annotations
 
@@ -30,7 +38,9 @@ def check_line(script_text: str, tts_text: str, heard: str, rd: ReadingDict, min
     （漢字からはどちらの読みで話したか分からないため。ひらがなや別の漢字で返れば食い違いとして検出できる）。"""
     expected = to_kana(tts_text, rd)
     script_yomi = nfkc(script_text)
-    for word, reading in sorted((yomi or {}).items(), key=lambda p: -len(p[0])):
+    heard_raw = nfkc(heard)
+    yomi_sorted = sorted((yomi or {}).items(), key=lambda p: -len(p[0]))
+    for word, reading in yomi_sorted:
         heard = heard.replace(word, kata_to_hira(reading))
         script_yomi = script_yomi.replace(word, kata_to_hira(reading))
     got = to_kana(heard, rd)
@@ -42,17 +52,38 @@ def check_line(script_text: str, tts_text: str, heard: str, rd: ReadingDict, min
         if alt_ratio > ratio:
             ratio = alt_ratio
     issues: list[dict] = []
+    heard_terms = rd.find(heard_raw)
     for e in rd.find(script_text):
-        if e.reading not in got:
-            issues.append({"type": "用語", "word": e.forms[0], "expected": e.reading})
-    for raw, reading in numbers_in(script_text):
+        # 文字起こしが辞書の書き方（G20 など）で返したなら、正しく聞き取れている。
+        # 読みで比べるときは、形態素解析で読みが少し変わる（ジートゥエンティ→ジイトゥエンティ）ことがあるので両方を見る
+        if e in heard_terms or e.reading in got or to_kana(e.reading) in got:
+            continue
+        issues.append({"type": "用語", "word": e.forms[0], "expected": e.reading})
+    # 行ごとに読みを指定した言葉（44年・30分・12月14日 など）と、読み辞書の言葉（G20 など）に含まれる数字は、
+    # 数字だけの読み（ヨンジュウヨン）では照合できない。これらは言葉ごと確かめ、数字の確認からは外す
+    masked = nfkc(script_text)
+    heard_digits = re.sub(r"[,\s]", "", heard_raw)
+    for word, reading in yomi_sorted:
+        w = nfkc(word)
+        if w not in masked:
+            continue
+        masked = masked.replace(w, "・")
+        # 言葉の中の数字（2桁以上か、万・億・兆付き）が、聞き取り結果に数字か読みで含まれているかを確かめる
+        for raw, num_reading in numbers_in(w):
+            digits = re.sub(r"[,\s]", "", re.sub(r"[万億兆]", "", raw))
+            if digits in heard_digits or hira_to_kata(reading) in got or num_reading in got:
+                continue
+            issues.append({"type": "数字", "word": w, "expected": hira_to_kata(reading)})
+    masked = rd.apply(masked)
+    for raw, reading in numbers_in(masked):
         if reading in got:
             continue
         if BIG_RE.search(raw) and to_kana(drop_big_units(raw), rd) in got:
             notes.append(f"{raw}：億・兆は文字起こしで落ちたため、数字の部分で確認")
             continue
         issues.append({"type": "数字", "word": raw, "expected": reading})
-    for m in UNIT_RE.finditer(nfkc(script_text)):
+    # 数字と単位の組み合わせ（ドルと円の取り違え、円の聞き落とし）は、読みを指定した言葉も含めて台本全体で確かめる
+    for m in UNIT_RE.finditer(rd.apply(nfkc(script_text))):
         raw = m.group(0)
         reading = to_kana(raw, rd)
         if reading in got or (BIG_RE.search(raw) and to_kana(drop_big_units(raw), rd) in got):
