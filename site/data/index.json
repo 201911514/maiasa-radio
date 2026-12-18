@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-19",
+   "weekday": "土",
+   "theme": "sum",
+   "title": "12月19日（土） 今週のまとめ",
+   "subtitle": "今週の話題を、もう一歩深く",
+   "topics": [
+    "日銀、1.5%に利上げ",
+    "エヌビディア半導体の問題、その後",
+    "ロシアとウクライナ、年末年始に休戦"
+   ],
+   "status": "公開OK",
+   "duration": 286.31,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 54,
+    "rechecked": 2,
+    "words": 209
+   }
+  },
+  {
    "date": "2026-12-18",
    "weekday": "金",
    "theme": "eco",
@@ -262,7 +283,7 @@
    ],
    "status": "公開OK",
    "duration": 280.48,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 52,
@@ -629,5 +650,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-18T04:32+09:00"
+ "updated": "2026-12-19T04:29+09:00"
 }
