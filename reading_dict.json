@@ -30,6 +30,8 @@
   {"reading": "イーユー", "forms": ["EU"]},
   {"reading": "ビービーシー", "forms": ["BBC"]},
   {"reading": "ジートゥエンティ", "forms": ["G20"]},
-  {"reading": "エヌエイチケー", "forms": ["NHK"]}
+  {"reading": "エヌエイチケー", "forms": ["NHK"]},
+  {"reading": "アマゾン", "forms": ["Amazon", "アマゾン"]},
+  {"reading": "アップル", "forms": ["Apple", "アップル"]}
  ]
 }
