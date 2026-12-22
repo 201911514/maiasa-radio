@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "weekday": "水",
+   "theme": "world",
+   "title": "12月23日（水） 世界ニュース特集",
+   "subtitle": "世界の話題を3つ、じっくり",
+   "topics": [
+    "米国の半導体輸出管理、議会を通過",
+    "トランプ氏とイスラエル新首相が会談へ",
+    "南スーダン、飢饉の恐れ"
+   ],
+   "status": "公開OK",
+   "duration": 283.42,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 58,
+    "rechecked": 1,
+    "words": 214
+   }
+  },
+  {
    "date": "2026-12-22",
    "weekday": "火",
    "theme": "eco",
@@ -268,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 297.26,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 56,
@@ -694,5 +715,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-22T04:28+09:00"
+ "updated": "2026-12-23T04:29+09:00"
 }
