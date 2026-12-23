@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "weekday": "木",
+   "theme": "ai",
+   "title": "12月24日（木） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "オープンエーアイ、未公開のAIを一部の企業に",
+    "半導体の輸出管理、中国が警告",
+    "エヌビディアの投資攻勢",
+    "世界の1分：米・イスラエル首脳会談"
+   ],
+   "status": "公開OK",
+   "duration": 278.62,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 2,
+    "words": 189
+   }
+  },
+  {
    "date": "2026-12-23",
    "weekday": "水",
    "theme": "world",
@@ -267,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 275.54,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 53,
@@ -715,5 +737,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-23T04:29+09:00"
+ "updated": "2026-12-24T04:29+09:00"
 }
