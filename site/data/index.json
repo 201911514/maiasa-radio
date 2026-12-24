@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "weekday": "金",
+   "theme": "eco",
+   "title": "12月25日（金） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "米中、貿易の休戦を半年延長",
+    "トランプ氏、輸出管理法案に署名へ",
+    "米国の物価、伸びが3年ぶりの高さ",
+    "世界の1分：クリスマスの休戦"
+   ],
+   "status": "公開OK",
+   "duration": 289.91,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 55,
+    "rechecked": 1,
+    "words": 214
+   }
+  },
+  {
    "date": "2026-12-24",
    "weekday": "木",
    "theme": "ai",
@@ -268,7 +290,7 @@
    ],
    "status": "公開OK",
    "duration": 270.07,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 56,
@@ -737,5 +759,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-24T04:29+09:00"
+ "updated": "2026-12-25T04:28+09:00"
 }
