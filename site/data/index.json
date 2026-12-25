@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-26",
+   "weekday": "土",
+   "theme": "sum",
+   "title": "12月26日（土） 今週のまとめ",
+   "subtitle": "今週の話題を、もう一歩深く",
+   "topics": [
+    "半導体の輸出管理法、署名へ",
+    "株と円の1週間",
+    "クリスマスの休戦、その結果"
+   ],
+   "status": "公開OK",
+   "duration": 287.57,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 53,
+    "rechecked": 0,
+    "words": 221
+   }
+  },
+  {
    "date": "2026-12-25",
    "weekday": "金",
    "theme": "eco",
@@ -268,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 282.32,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 54,
@@ -759,5 +780,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-25T04:28+09:00"
+ "updated": "2026-12-26T04:28+09:00"
 }
