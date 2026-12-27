@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "weekday": "月",
+   "theme": "ai",
+   "title": "12月28日（月） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "北朝鮮のハッカー、米国のAIを悪用",
+    "SKハイニックス、AI向けメモリーを量産",
+    "ソフトバンク、子会社の上場を見送り",
+    "世界の1分：休戦明けにキーウ攻撃"
+   ],
+   "status": "公開OK",
+   "duration": 276.52,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 60,
+    "rechecked": 2,
+    "words": 191
+   }
+  },
+  {
    "date": "2026-12-26",
    "weekday": "土",
    "theme": "sum",
@@ -267,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 280.5,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 55,
@@ -780,5 +802,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-26T04:28+09:00"
+ "updated": "2026-12-28T04:27+09:00"
 }

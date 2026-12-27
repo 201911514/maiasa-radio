@@ -32,6 +32,10 @@
   {"reading": "ジートゥエンティ", "forms": ["G20"]},
   {"reading": "エヌエイチケー", "forms": ["NHK"]},
   {"reading": "アマゾン", "forms": ["Amazon", "アマゾン"]},
+  {
+   "reading": "エスケー",
+   "forms": ["SK"]
+  },
   {"reading": "アップル", "forms": ["Apple", "アップル"]}
  ]
 }
