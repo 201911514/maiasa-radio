@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "weekday": "火",
+   "theme": "eco",
+   "title": "12月29日（火） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "日経平均、6万円を割り込む",
+    "半導体の法律、署名せずに成立へ",
+    "円安、1ドル162円台",
+    "世界の1分：米軍がキューバを攻撃"
+   ],
+   "status": "公開OK",
+   "duration": 296.24,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 59,
+    "rechecked": 2,
+    "words": 216
+   }
+  },
+  {
    "date": "2026-12-28",
    "weekday": "月",
    "theme": "ai",
@@ -268,7 +290,7 @@
    ],
    "status": "公開OK",
    "duration": 277.27,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 60,
@@ -802,5 +824,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-28T04:27+09:00"
+ "updated": "2026-12-29T04:27+09:00"
 }
