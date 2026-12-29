@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-30",
+   "weekday": "水",
+   "theme": "world",
+   "title": "12月30日（水） 世界ニュース特集",
+   "subtitle": "世界の話題を3つ、じっくり",
+   "topics": [
+    "キューバ、米国との国交を断絶",
+    "ロシアとウクライナ、新年の休戦と捕虜交換",
+    "ホルムズ海峡、緊張つづく"
+   ],
+   "status": "公開OK",
+   "duration": 284.43,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 53,
+    "rechecked": 2,
+    "words": 206
+   }
+  },
+  {
    "date": "2026-12-29",
    "weekday": "火",
    "theme": "eco",
@@ -268,7 +289,7 @@
    ],
    "status": "公開OK",
    "duration": 281.19,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 54,
@@ -824,5 +845,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-29T04:27+09:00"
+ "updated": "2026-12-30T04:27+09:00"
 }
