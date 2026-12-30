@@ -36,6 +36,14 @@
    "reading": "エスケー",
    "forms": ["SK"]
   },
+  {
+   "reading": "スペースエックス",
+   "forms": ["SpaceX", "スペースX"]
+  },
+  {
+   "reading": "エックスエーアイ",
+   "forms": ["xAI"]
+  },
   {"reading": "アップル", "forms": ["Apple", "アップル"]}
  ]
 }

@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "weekday": "木",
+   "theme": "ai",
+   "title": "12月31日（木） AIの回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "グーグル、最新AIのプログラムが盗まれる",
+    "AI大手5社のトップ、議会で証言へ",
+    "今年のAIをふり返る",
+    "世界の1分：捕虜交換と新年の休戦"
+   ],
+   "status": "公開OK",
+   "duration": 283.53,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 57,
+    "rechecked": 3,
+    "words": 190
+   }
+  },
+  {
    "date": "2026-12-30",
    "weekday": "水",
    "theme": "world",
@@ -845,5 +867,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-30T04:27+09:00"
+ "updated": "2026-12-31T04:30+09:00"
 }
