@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "weekday": "金",
+   "theme": "eco",
+   "title": "1月1日（金） 経済の回",
+   "subtitle": "＋世界の1分ニュース",
+   "topics": [
+    "日経平均、年末初の6万円台",
+    "米国株、去年は控えめな上昇",
+    "今年の経済の注目点",
+    "世界の1分：新年の休戦"
+   ],
+   "status": "公開OK",
+   "duration": 294.76,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 0,
+    "words": 224
+   }
+  },
+  {
    "date": "2026-12-31",
    "weekday": "木",
    "theme": "ai",
@@ -274,7 +296,7 @@
    ],
    "status": "公開OK",
    "duration": 285.24,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 56,
@@ -867,5 +889,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2026-12-31T04:30+09:00"
+ "updated": "2027-01-01T04:28+09:00"
 }
