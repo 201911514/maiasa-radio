@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2027-01-02",
+   "weekday": "土",
+   "theme": "sum",
+   "title": "1月2日（土） 今週のまとめ",
+   "subtitle": "今週の話題を、もう一歩深く",
+   "topics": [
+    "米国のキューバ攻撃、その後",
+    "株の1年をふり返る",
+    "新年の休戦と捕虜交換"
+   ],
+   "status": "公開OK",
+   "duration": 286.49,
+   "audio": true,
+   "check": {
+    "status": "公開OK",
+    "lines": 56,
+    "rechecked": 2,
+    "words": 230
+   }
+  },
+  {
    "date": "2027-01-01",
    "weekday": "金",
    "theme": "eco",
@@ -274,7 +295,7 @@
    ],
    "status": "公開OK",
    "duration": 288.08,
-   "audio": true,
+   "audio": false,
    "check": {
     "status": "公開OK",
     "lines": 55,
@@ -889,5 +910,5 @@
   }
  ],
  "listen_time": "05:30",
- "updated": "2027-01-01T04:28+09:00"
+ "updated": "2027-01-02T04:27+09:00"
 }
